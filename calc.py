@@ -5,4 +5,5 @@ def sub(a,b):
 def mul(a,b):
     return a*b
 def divide(a,b):
-    return a/b
+    """divide a by b"""
+    return (a/b)
